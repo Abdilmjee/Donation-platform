@@ -1,0 +1,1072 @@
+body {
+    /* font-family: sans-serif; */
+    margin: 0;
+    padding: 0;
+    background-color: #ecf6f0;
+    direction: rtl;
+}
+
+/* body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f0f2f5;
+    margin: 0;
+} */
+
+.card {
+    background: linear-gradient(135deg, #ffffff, #f8f9fa);
+    /* width: 90%; */
+    max-width: 500px;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+    /* margin: 20px; */
+    position: relative;
+}
+
+/* الصورة */
+.mosque-image {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+/* حقل الإدخال */
+.custom-amount {
+    /* display: none; */
+    width: 90%;
+    padding: 12px;
+    border: 2px solid #8a6436;
+    border-radius: 8px;
+    margin: 10px 0;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* أزرار خاصة */
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    text-align: center;
+   margin:  10px 90px;
+}
+
+.cart-btn {
+    background: #005f4b !important;
+    flex: 1;
+padding: 11px;
+border: none;
+border-radius: 8px;
+color: beige;
+cursor: pointer;
+transition: all 0.3s ease;
+font-weight: 500;
+}
+
+.donate-btn {
+    background: #cb8e41;
+    flex: 1;
+    color: #fff;
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+.donate-btn:hover{
+    background: #ffaf10a3;
+    transform: translateY(-2px)
+}
+.date a{
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    color: #8a6436;
+}
+
+/* التعديلات الأخرى */
+.title {
+    color: #8a6436;
+    font-size: 1.4rem;
+    margin-bottom: 0px;
+    text-align: right;
+}
+
+.project-info {
+    background: #f8f9fa;
+    padding: 0px;
+    border-radius: 10px;
+    /* margin-bottom: 20px; */
+}
+.project-info p {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.project-name {
+    color: #2d3436;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.location {
+    color: #636e72;
+    font-size: 0.9rem;
+}
+
+.progress-container {
+    margin: 20px 0;
+}
+
+.progress-bar {
+    height: 21px;
+background: #c5dad7;
+border-radius: 14px;
+overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #298370;
+    width: 17%;
+    transition: width 0.3s ease;
+}
+
+.amounts {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.amount-box {
+    text-align: center;
+    padding: 7px;
+    color: #fff;
+    background: #005f4b;
+    border-radius: 8px;
+    flex: 1;
+    margin: 0 3px;
+    /* font-weight: 500; */
+}
+.my-button {
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px; /* مسافة بين الصورة والنص */
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .button-icon {
+    width: 20px; /* تحديد حجم الأيقونة */
+    height: 20px;
+  }
+.login{
+    position: absolute;
+    left: 230px;
+    top: 5px;
+    /* background-color: #005f4b; */
+    /* color: #fff; */
+    padding: 14px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+.login:hover{
+    color: #fff;
+    background-color: #054227;
+}
+.donation-buttons {
+    display: flex;
+    gap: 10px;
+    margin:12px 40px;
+    flex-wrap: wrap;
+}
+
+.carts img{
+    width: 100%;
+    height: 24px;
+
+}
+.carts{
+    position:absolute   ;
+    left: 206px;
+    bottom: 28px;
+}
+
+.donation-btn {
+    flex: 1;
+padding: 11px;
+border: none;
+border-radius: 8px;
+background: #cb8e41;
+/* #e6a116 */
+color: #fff;
+cursor: pointer;
+transition: all 0.3s ease;
+font-weight: 600;
+}
+
+.donation-btn:hover {
+    background:#e6a116a3;
+    transform: translateY(-2px);
+}
+
+.percentage {
+    position: absolute;
+text-align: center;
+font-size: 1rem;
+color: #ffffff;
+font-weight: bold;
+/* margin: -10px 0; */
+/* bottom: 240px; */
+/* top: 440px; */
+right: 32px;
+}
+
+.date {
+    color: #636e72;
+    font-size: 0.9rem;
+    text-align: center;
+    margin-top:21px
+}
+.amount-box {
+    min-width: 120px;
+}
+
+.islamic-decoration img{
+    width: 90%;
+    height: auto
+
+}
+@media (max-width: 480px) {
+    /* .donation-btn {
+        flex: 1 0 45%;
+    } */
+    .percentage{
+        position: absolute;
+text-align: center;
+font-size: 1.1rem;
+color: beige;
+font-weight: bold;
+/* bottom: 214px; */
+right: 32px;
+    }
+
+}
+.container h1{
+    text-align: center;
+    /* padding: 0px 0px; */
+    color: #2a5a3c;
+    border-radius: 12px;
+    margin-top: 12px;
+    font-weight: 700;
+}
+
+/* glf */
+#glf{
+    padding: 4px 12px;
+    /* display: flex;
+    gap: 7px; */
+    border-radius: 8px;
+    border: 0;
+    background: #005f4b36;
+    font-size: 14px;
+}
+#glf a{
+    text-decoration: none;
+    padding: 3px;
+    display: flex;
+    gap: 4px;
+        color: #006400;
+
+}
+/* section peg*/
+
+.main-content {
+            padding: 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin: 20px 0;
+            color: #2c5e80;
+            font-size: 2rem;
+        }
+        
+        /* hr {
+            border: 0;
+            height: 2px;
+            background-color: #2c5e80;
+            margin: 20px auto;
+            width: 80%;
+        }
+         */
+        /* تصميم حاويات المشاريع */
+        .contai {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px 0;
+        }
+        
+        .about-us, 
+        .our-services, 
+        .donation-opportunities, 
+        .latest-projects {
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            text-align: center;
+        }
+        
+        .about-us:hover, 
+        .our-services:hover, 
+        .donation-opportunities:hover, 
+        .latest-projects:hover {
+            transform: translateY(-5px);
+        }
+        
+        .imgs {
+            width: 100%;
+            height: 130px;
+            overflow: hidden;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+        
+        .imgs img {
+            width: 40%;
+            /* height: 100%; */
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .imgs img:hover {
+            transform: scale(1.05);
+        }
+/*         
+        h2 {
+            color: #2c5e80;
+            margin-top: 10px;
+            font-size: 1.5rem;
+        } */
+        
+
+
+/*  */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* مسافة بين الشعار وشريط التنقل */
+}
+
+.header-right .logo img {
+    max-height: 50px; /* تحديد أقصى ارتفاع للشعار */
+}
+
+.main-navigation ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.main-navigation ul li {
+    margin-right: 20px;
+}
+
+.main-navigation ul li:last-child {
+    margin-right: 0;
+}
+
+.main-navigation ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 21px;
+    margin: 12px;
+    color: #000;
+
+}
+.main-navigation ul li a:hover {
+
+    background-color: #005f4b;
+    color: #fff;
+    padding: 14px 20px;
+    border-radius: 10px;
+
+    transition: background-color 0.3s ease;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    background-color: #fff;
+    padding: 15px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+}
+
+.menu-button {
+    background: none;
+    border: none;
+    font-size: 1.5em;
+    cursor: pointer;
+    display: none; /* إخفاء الزر على الشاشات الكبيرة */
+}
+
+.header-right .logo {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filter-button {
+    background-color: #e0e0e0;
+    color: #333;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.filter-button.active {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.donation-card {
+    /* margin: 15px; */
+    display: grid
+;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+/* .card{
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin: 15px;
+
+} */
+.card-image {
+    position: relative;
+}
+
+.card-image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+.bottom-navigation {
+    background-color: #fff;
+    box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    z-index: 100; /* التأكد من ظهوره فوق المحتوى */
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #777;
+    text-decoration: none;
+    font-size: 1.2em;
+}
+
+.nav-item.active {
+    color: #4CAF50;
+}
+
+.fab-button {
+    background-color: #ffc107;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    font-size: 1em;
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    display: none; /* إخفاء الزر على الشاشات الكبيرة */
+    align-items: center;
+    justify-content: center;
+}
+
+.main-navigation {
+    display: none; /* إخفاء شريط التنقل على الشاشات الصغيرة افتراضيًا */
+}
+
+.main-navigation.open {
+    display: block; /* إظهار شريط التنقل عند إضافة الفئة 'open' */
+    position: absolute; /* لضمان ظهوره فوق العناصر الأخرى */
+    top: 60px; /* تعديل حسب ارتفاع الشريط العلوي */
+    left: 0;
+    background-color: #fff;
+    width: 100%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 10px 20px;
+    z-index: 101; /* أعلى من العناصر الأخرى */
+    text-align: center;
+}
+
+.main-navigation.open ul {
+    flex-direction: column; /* عرض العناصر عموديًا في القائمة المفتوحة */
+}
+
+.main-navigation.open ul li {
+  margin:   28px 30px 0px 0px;
+}
+
+.main-navigation.open ul li:last-child {
+    margin-bottom: 0;
+}
+
+
+
+
+
+/* hero scshin */
+
+.hero-section {
+    position: relative;
+    overflow: hidden; /* لإخفاء أي جزء زائد من الصور */
+    height: 600px; /* ارتفاع مبدئي لقسم البطل */
+}
+
+.slideshow-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.carts span{
+    position: absolute;
+    color: #8a6436;
+}
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+    /* background: linear-gradient(to left top, rgba(0, 0, 0, 0.7) 50%, rgba(0, 0, 0, 0.3) 60%,rgba(0, 0, 0, 0.3) 60%, transparent 100%); */
+    background:linear-gradient(323deg, rgb(0, 0, 0) , rgba(0, 0, 0, -0.5)120% )
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 16px;
+    position: absolute;
+    right: 0px;
+
+}
+
+.hero-slogan {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-align: right;
+    
+}
+
+.hero-description {
+    font-size: 27px;;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    text-align: right;
+}
+
+.donate-button {
+    background-color: #fff;
+    color: #000;
+    padding: 15px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    position: absolute;
+    right: 17px;
+
+}
+
+.donate-button:hover {
+    background-color: #00b894;
+    color: #fff;
+}
+
+
+.mosque-footer {
+    background: #ecf6f0;
+    border-top: 3px solid #2a5a3c;
+    color: #333;
+    font-family: 'Cairo', sans-serif;
+    padding:0px 0 0;
+}
+
+.footer-main {
+    max-width: 1200px;
+    margin: 0px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 0px 20px;
+}
+
+.footer-section {
+    padding: 15px;
+}
+
+.footer-title {
+    color: #2a5a3c;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.footer-title::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 50px;
+    height: 2px;
+    background: #d4af37;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #555;
+    transition: color 0.3s;
+    text-decoration: none;
+
+}
+
+.footer-links a:hover {
+    color: #2a5a3c;
+}
+
+.contact-info p {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-media {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-media a {
+    color: #2a5a3c;
+    font-size: 1.5rem;
+    transition: transform 0.3s;
+}
+
+.social-media a:hover {
+    transform: translateY(-3px);
+}
+
+.newsletter-form input {
+    width: 90%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+hr{
+    width: 161px;
+    height: 1px;
+    /* font-size: 40px; */
+    padding: 2px;
+    background: rgb(212 175 81);
+    border: 0;
+    font-size: 48px;
+    border-radius:32px
+}
+.newsletter-form button {
+    background: #2a5a3c;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.app-download img {
+    height: 19px;
+    margin-top: 15px;
+    margin-right: 10px;
+}
+
+.footer-bottom {
+    background: #2a5a3c;
+    color: white;
+    padding: 5px;
+    margin-top: 59px;
+}
+
+.copyright {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.legal-links a {
+    color: white;
+    margin-right: 20px;
+}
+
+.arabic-pattern {
+    font-size: 2rem;
+    color: #d4af37;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+/* تصميم متجاوب */
+@media (max-width: 768px) {
+    .footer-main {
+        grid-template-columns: 1fr;
+    }
+    
+    .copyright {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    .container {
+        padding: 15px;
+    }
+    
+    .header-right .logo {
+        font-size: 1em;
+    }
+
+    .menu-button {
+        display: block; /* إظهار زر القائمة على الشاشات الصغيرة */
+    }
+
+    .filter-buttons {
+        overflow-x: auto; /* السماح بالتمرير الأفقي لأزرار الفلترة */
+        justify-content: flex-start;
+        padding: 10px 0;
+    }
+
+    .donation-card {
+        flex-direction: column; /* يبقى الترتيب عموديًا على الشاشات الصغيرة */
+    }
+   
+    .bottom-navigation {
+        display: flex; /* إظهار شريط التنقل السفلي على الشاشات الصغيرة */
+    }
+
+    .fab-button {
+        display: flex; /* إظهار زر الإجراء العائم على الشاشات الصغيرة */
+    }
+    .header-right {
+        gap: 10px; /* تقليل المسافة على الشاشات الصغيرة */
+    }
+
+    .header-right .logo img {
+        max-height: 50px;
+        position: absolute;
+        right: 132px;
+        top: 10px;
+    }
+
+    .main-navigation {
+        display: none; /* إخفاء شريط التنقل على الشاشات الصغيرة */
+    }   
+
+    .hero-slogan {
+        font-size: 1.4em;
+        text-align:right;
+    }
+
+    .hero-description {
+        font-size: 1em;
+        text-align: right;
+    }
+
+    .donate-button {
+        padding: 10px 14px;
+        font-size: 15px;
+        position: absolute;
+        right: 18px;
+        bottom: 0px;
+    }
+    .login{
+        display: contents;
+    }
+    .carts{
+        left: 50px;
+    bottom: 16px;
+    }
+
+}
+
+@media (min-width: 769px) {
+
+    .bottom-navigation {
+        display: none; /* إخفاء شريط التنقل السفلي على الشاشات الكبيرة */
+    }
+
+    .menu-button, .fab-button {
+        display: none; /* إخفاء زر القائمة والزر العائم على الشاشات الكبيرة */
+    }
+
+    .card-image {
+        flex: 1;
+    }
+    .stats-grid {
+        grid-template-columns: repeat(3, 1fr); /* 3 أعمدة على الشاشات المتوسطة والكبيرة */
+    }
+
+    .main-navigation {
+        display: flex; /* إظهار شريط التنقل على الشاشات الكبيرة */
+    }
+
+    .main-navigation ul {
+        flex-direction: row; /* عرض العناصر أفقيًا على الشاشات الكبيرة */
+    }
+
+    .main-navigation.open {
+        display: none; /* إخفاء القائمة المفتوحة على الشاشات الكبيرة */
+    }
+}
+
+
+
+
+/* تحت */
+.conta {
+    max-width: 1200px; /* عرض أكبر للمحتوى */
+    margin: 0 auto;
+    padding: 20px;
+}
+.secti {
+    margin-bottom: 32px; /* مساحة أكبر بين الأقسام */
+}
+.section-title {
+    font-size: 28px; /* حجم أكبر للعنوان */
+    font-weight: bold;
+    color: #2a5a3c; /* لون رمادي داكن */
+    text-align: center;
+    margin-bottom: 16px;
+    /* margin-top: 54px; */
+}
+.section-description {
+    font-size: 18px; /* حجم أكبر للوصف */
+    color: #000000; /* لون رمادي متوسط */
+    text-align: center;
+    line-height: 1.75; /* تباعد الأسطر لسهولة القراءة */
+}
+.stats-grid {
+    display: grid;
+    /* grid-template-columns: 1fr; عمود واحد على الشاشات الصغيرة */
+    gap: 24px; /* مساحة أكبر بين العناصر */
+}
+
+.stats-card {
+    background-color: #fff; /* خلفية بيضاء */
+    border-radius: 42px; /* حواف مستديرة */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* ظل خفيف */
+    /* padding: 8px; حشو داخلي أكبر */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.stats-icon {
+    color: #10b981; /* لون أخضر */
+    font-size: 40px; /* حجم الأيقونة */
+}
+.stats-value {
+    font-size: 21px; /* حجم أكبر للرقم */
+    font-weight: bold;
+    color:#005f4b; /* لون أزرق */
+    margin-top:0px;
+   
+}
+.stats-label {
+    font-size: 18px; /* حجم أكبر للتسمية */
+    color: #005f4b;
+    font-weight: 700; /* لون رمادي داكن */
+    margin-top:0px
+}
+.stats-icon img{
+    padding: 12px;
+    background-color: #f3fcf6;
+    border-radius: 50%;
+}
+
+/* icons */
+#sbtn {
+    background-color: #2a5a3c;
+    position: fixed;
+    width: 45px;
+    height: 45px;
+    color: #fff;
+    padding: 8px;
+    font-size: 20px;
+    right: 14px;
+    bottom: 50px;
+    border: none;
+    cursor: pointer;
+    z-index: 4;
+    border-radius: 30px;
+    font-size: 16px;
+}
+
+#watsAap {
+    background-color:#2a5a3c;
+    position: fixed;
+    width: 63px;
+    height: 71px;
+    color: #fff;
+    padding: 0px;
+    font-size: 20px;
+    left: 14px;
+    bottom: 100px;
+    border: none;
+    cursor: pointer;
+    z-index: 4;
+    border-radius: 60px;
+    font-size: 30px;
+}
+#sbtn1 {
+    background-color: #fff;
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    color: #fff;
+    padding: 5px;
+    font-size: 20px;
+    right: 14px;
+    bottom: 106px;
+    border: revert-layer;
+    cursor: pointer;
+    z-index: 4;
+    border-radius: 30px;
+    font-size: 29px;
+}
+#watsAap i {
+    font-size: 45px;
+    font-weight: bold;
+    color: #fff;
+}
+#sbtn1 i {
+    font-size: 32px;
+    font-weight: bold;
+    color: #2a5a3c;
+}
+
+
+
+/* اشعارات */
+.notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 15px 25px;
+    border-radius: 5px;
+    color: white;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    animation: slideIn 0.3s ease-out;
+}
+
+.notification.success { background: #28a745; }
+.notification.error { background: #dc3545; }
+
+@keyframes slideIn {
+    from { transform: translateX(100%); }
+    to { transform: translateX(0); }
+}
